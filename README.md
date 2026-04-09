@@ -34,3 +34,11 @@ This repository contains all my **C and C++ programs** written from the **first 
 1. Clone the repository:
 ```bash
 git clone https://github.com/your-username/cpp-portfolio.git
+
+# For C programs
+gcc program.c -o program
+./program
+
+# For C++ programs
+g++ program.cpp -o program
+./program
